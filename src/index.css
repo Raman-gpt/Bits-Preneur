@@ -1,0 +1,104 @@
+:root {
+  /* Light Green Eco Theme Palette */
+  --color-primary: #2E7D32;
+  /* Dark Green */
+  --color-primary-light: #4CAF50;
+  /* Standard Green */
+  --color-primary-dark: #1B5E20;
+  /* Deep Forest Green */
+
+  --color-accent: #8BC34A;
+  /* Light Green Accent */
+  --color-accent-light: #DCEDC8;
+  /* Very Light Green Background */
+
+  --color-bg-main: #F1F8E9;
+  /* Off-white/Green tint for main background */
+  --color-bg-secondary: #FFFFFF;
+  /* White for cards, headers */
+  --color-bg-card: #FFFFFF;
+
+  --color-text-main: #1A1A1A;
+  /* Soft Black */
+  --color-text-muted: #555555;
+  /* Gray for secondary text */
+  --color-border: #C8E6C9;
+  /* Light Green Border */
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.1);
+
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.section-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

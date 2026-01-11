@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🌱 Launch Ecofy (Network Link)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "dev"
+            ],
+            "cwd": "${workspaceFolder}",
+            "serverReadyAction": {
+                "pattern": "Ecofy Network:.*(http://[\\d.]+:\\d+/)",
+                "uriFormat": "%s",
+                "action": "openExternally"
+            },
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "💻 Launch Ecofy (Localhost)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "dev"
+            ],
+            "cwd": "${workspaceFolder}",
+            "serverReadyAction": {
+                "pattern": "Ecofy Local:.*(http://localhost:\\d+/)",
+                "uriFormat": "%s",
+                "action": "openExternally"
+            },
+            "console": "integratedTerminal"
+        }
+    ]
+}
